@@ -11,15 +11,15 @@
     extraOptions = [
       "--group-directories-first"
       "--no-quotes"
-      "--header" # Show header row
+      "--header"
       "--git-ignore"
       "--icons=always"
       # "--time-style=long-iso" # ISO 8601 extended format for time
-      "--classify" # append indicator (/, *, =, @, |)
-      "--hyperlink" # make paths clickable in some terminals
+      "--classify"
+      "--hyperlink=always"
     ];
   };
-  # Aliases to make `ls`, `ll`, `la` use eza
+
   home.shellAliases = {
     ls = "eza";
     lt = "eza --tree --level=2";
