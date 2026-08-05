@@ -27,6 +27,7 @@
 
       # Eden Switch Emu
       ".local/share/eden"
+      ".config/eden"
 
       # Nixos Config
       "nix-config"
