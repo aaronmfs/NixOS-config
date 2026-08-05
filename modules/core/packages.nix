@@ -7,5 +7,7 @@
 
     mullvad-browser
     firefox
+
+    eden
   ];
 }

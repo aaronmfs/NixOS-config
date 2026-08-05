@@ -17,7 +17,7 @@
     };
 
     # NOTE: Flatpak stuffs
-    # nix-flatpak.url = "github:gmodena/nix-flatpak?ref=latest";
+    nix-flatpak.url = "github:gmodena/nix-flatpak?ref=latest";
 
     plasma-manager = {
       url = "github:nix-community/plasma-manager";
@@ -36,7 +36,7 @@
     impermanence,
     nixvim,
     # NOTE: Flatpak stuffs
-    # nix-flatpak,
+    nix-flatpak,
     plasma-manager,
     ...
   } @ inputs: let
@@ -52,7 +52,7 @@
         modules = [
           ./profiles/${profile}
           # NOTE: Flatpak stuffs
-          # nix-flatpak.nixosModules.nix-flatpak
+          nix-flatpak.nixosModules.nix-flatpak
         ];
       };
   in {

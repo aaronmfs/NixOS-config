@@ -11,7 +11,7 @@
     enable = true;
 
     packages = [
-      # "com.usebottles.bottles"
+      "com.usebottles.bottles"
       # "org.vinegarhq.Sober"
       # {
       #   flatpakref = "https://elyprismlauncher.github.io/flatpak/elyprismlauncher.flatpakref";
@@ -20,18 +20,14 @@
     ];
 
     # Flatpak app fixes
-    # overrides = {
-    #   "com.usebottles.bottles" = {
-    #     Context = {
-    #       filesystems = ["/home/aaronmfs/Games/:ro"];
-    #     };
-    #   };
-    #   "io.mrarm.mcpelauncher" = {
-    #     Environment = {
-    #       QT_STYLE_OVERRIDE = "";
-    #     };
-    #   };
-    # };
+    overrides = {
+      "com.usebottles.bottles" = {
+        Context = {
+          filesystems = ["/home/aaronmfs/Games/"];
+          # filesystems = ["/home/aaronmfs/Games/:ro"];
+        };
+      };
+    };
 
     update.onActivation = true;
   };

@@ -25,15 +25,15 @@
       ".local/share/qBittorrent"
       ".cache/qBittorrent"
 
+      # Eden Switch Emu
+      ".local/share/eden"
+
       # Nixos Config
       "nix-config"
     ];
 
     files = [
       ".local/share/nix/trusted-settings.json"
-
-      # Plasma Wallpaper
-      ".config/plasma-org.kde.plasma-desktop-appletsrc"
     ];
   };
 }

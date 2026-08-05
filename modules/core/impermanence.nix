@@ -9,7 +9,7 @@
     hideMounts = true;
     directories = [
       "/var/log"
-      "/var/lib/bluetooth"
+      # "/var/lib/bluetooth"
       "/var/lib/NetworkManager"
       "/etc/ssh"
       "/etc/NetworkManager/system-connections"

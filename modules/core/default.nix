@@ -17,9 +17,9 @@ in {
       ./impermanence.nix
       ./user.nix
       ./packages.nix
-      ./steam.nix
       ./vial.nix
       ./stylix.nix
+      ./flatpak.nix
       ./plasma
       inputs.stylix.nixosModules.stylix
     ]
